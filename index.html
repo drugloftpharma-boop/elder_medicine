@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Elder Laboratories April 2026 medicine product catalogue and ordering portal.">
+  <title>Elder Pharma | Medicine Catalogue & Orders</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">ELDER’S PRICE LIST PTR • APRIL 2026 • Prices may change without notice</div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Elder Pharma home"><span class="brand-mark">E</span><span><strong>Elder</strong><small>LABORATORIES LTD.</small></span></a>
+    <div class="search-wrap"><input id="searchInput" type="search" placeholder="Search medicine, composition or brand…" autocomplete="off"><button id="clearSearch" class="icon-btn" aria-label="Clear search">×</button></div>
+    <nav class="actions">
+      <button class="action-btn" id="accountBtn">Account</button>
+      <button class="action-btn cart-btn" id="cartBtn">Cart <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Elder Laboratories • April 2026 Catalogue</span>
+        <h1>Medicine ordering, <span>made simple.</span></h1>
+        <p>Browse the products and rates from the supplied Elder PTR price list. Search, add to cart, sign in, and create a purchase order from one responsive website.</p>
+        <div class="hero-buttons"><button class="primary" id="browseBtn">Browse products</button><button class="secondary" id="sourceBtn">View catalogue source</button></div>
+        <div class="hero-stats"><div><b id="productCount">0</b><small>catalogue items</small></div><div><b>₹ PTR</b><small>supplier rate shown</small></div><div><b>MRP</b><small>as listed in PDF</small></div></div>
+      </div>
+      <div class="hero-card"><div class="hero-card-top"><span>PRICE LIST</span><span>APRIL 2026</span></div><div class="hero-card-title">Elder<br><em>Laboratories Ltd.</em></div><div class="hero-card-lines"><i></i><i></i><i></i></div><div class="hero-card-bottom">Tablets • Capsules • Softgel • Injection • Ointments • Powder • Liquids</div></div>
+    </section>
+
+    <section class="catalogue" id="catalogue">
+      <aside class="filters">
+        <div class="filter-head"><h2>Browse</h2><button id="resetFilters">Reset</button></div>
+        <label class="filter-label">Category</label>
+        <div id="categoryFilters" class="category-list"></div>
+        <label class="filter-label">Price range (MRP)</label>
+        <div class="range-row"><input id="minPrice" type="number" min="0" placeholder="Min"><span>—</span><input id="maxPrice" type="number" min="0" placeholder="Max"></div>
+        <label class="filter-label">Sort</label>
+        <select id="sortSelect"><option value="relevance">Relevance</option><option value="name">Name A–Z</option><option value="mrpLow">MRP low to high</option><option value="mrpHigh">MRP high to low</option><option value="ptrLow">PTR low to high</option></select>
+        <div class="notice"><b>Important</b><p>Rates are reproduced from the supplied April 2026 PDF. The PDF itself states that prices may change without notice.</p></div>
+      </aside>
+      <div class="products-area">
+        <div class="catalogue-head"><div><span class="eyebrow">PRODUCT CATALOGUE</span><h2>All products</h2></div><div class="result-meta" id="resultMeta">Loading…</div></div>
+        <div id="productGrid" class="product-grid"></div>
+        <div id="emptyState" class="empty hidden"><div class="empty-icon">⌕</div><h3>No products found</h3><p>Try another medicine name, brand, or price range.</p></div>
+        <div id="loadMoreWrap" class="load-more-wrap"><button id="loadMore" class="secondary">Load more</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div><b>Elder Pharma Storefront</b><p>Catalogue data and product visuals are sourced from the supplied Elder’s Price List PTR — April 2026.</p></div><div><b>Ordering</b><p>Cart and order flow are browser-based demo functionality. Connect a secure backend/payment provider before production use.</p></div><div><b>Source</b><p>www.elderpharma.com • sales.elderpharma.com</p></div></footer>
+
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast"></div>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

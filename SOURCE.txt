@@ -1,0 +1,3 @@
+Source used to build this website:
+Elder Price List PTR (APRIL 2026).pdf (75 pages), supplied in the conversation.
+The original PDF is not bundled in this ZIP to keep the website download size practical.
